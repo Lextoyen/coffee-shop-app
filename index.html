@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Phetsarath:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body >
+  <header>
+  
+
+
+    <h1>☕ Coffee Shop(Poukky)</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Order</a>
+    </nav>
+  </header>
+    
+<h2>ເມນູຮ້ານກາເຟ</h2>
+<div id="menu">
+  <div class="item">
+    <p>ກາເຟດຳ - 20,000 Kip</p>
+    <button data-name="ກາເຟດຳ" data-price="20000" onclick="addToCart(this)">ສັ່ງ</button>
+  </div>
+  <div class="item">
+    <p>ລາເຕ້  - 25,000 Kip</p>
+    <button data-name="ລາເຕ້" data-price="25000" onclick="addToCart(this)">ສັ່ງ</button>
+  </div>
+  <div class="item">
+    <p>ມ໋ອກຄ່າ - 30,000 Kip</p>
+    <button data-name="ມ໋ອກຄ່າ" data-price="30000" onclick="addToCart(this)">ສັ່ງ</button>
+  </div>
+
+
+  <div class="item">
+    <p>ຄາປູຊິໂນ້ - 20,000 Kip</p>
+    <button data-name="ຄາປູຊິໂນ້" data-price="20000" onclick="addToCart(this)">ສັ່ງ</button>
+  </div>
+  <div class="item">
+    <p>ຊາຂຽວ - 25,000 Kip</p>
+    <button data-name="ຊາຂຽວ" data-price="25000" onclick="addToCart(this)">ສັ່ງ</button>
+  </div>
+  <div class="item">
+    <p>ໂກໂກ້ - 30,000 Kip</p>
+    <button data-name="ໂກໂກ້" data-price="30000" onclick="addToCart(this)">ສັ່ງ</button>
+  </div>
+
+   
+</div>
+
+<h2>ກະຕ່າສິນຄ້າ</h2>
+
+<!-- ปุ่มลบทั้งหมด -->
+<button id="clear-cart" onclick="clearCart()">ລົບລາຍການທັງຫມົດ</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>ເມນູ</th>
+      <th>ຈຳນວນ</th>
+      <th>ລາຄາ/ຈອກ</th>
+      <th>ລວມ</th>
+    </tr>
+  </thead>
+  <tbody id="cart-body">
+    <!-- JS จะเติมตรงนี้ -->
+  </tbody>
+</table>
+<div id="total">0 Kip</div>
+
+  
+  <!-- Footer -->
+<footer>
+  <p>© 2025 ຮ້ານກາເຟຂອງຂ້ອຍ | ປຸກກີ້</p>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
